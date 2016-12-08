@@ -7,6 +7,7 @@ Senkron istekte bulunur. Servisin güvenlik prosedürüne göre aşağıdaki gib
 
 
 Örn.
+
 `HttpServiceRequest httpServiceRequest = new HttpServiceRequest(); `
 `HttpServiceRequest httpServiceRequest = new HttpServiceRequest("userName","password"); `
 `HttpServiceRequest httpServiceRequest = new HttpServiceRequest("token");`
