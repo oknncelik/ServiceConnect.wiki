@@ -255,7 +255,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
 
-### 6. POST
+### 6. POST`<T>`
 
 **Kullanım :**
 
