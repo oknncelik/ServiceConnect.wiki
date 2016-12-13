@@ -204,7 +204,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+`request.POST<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -260,7 +260,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`request.POST<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
