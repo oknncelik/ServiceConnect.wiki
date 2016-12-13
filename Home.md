@@ -123,7 +123,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
@@ -137,7 +137,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
@@ -151,5 +151,153 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
+
+
+### 4. POST
+
+**Kullanım :**
+
+
+`request.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+### 5. POST`<T>`
+
+**Kullanım :**
+
+
+`request.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+### 6. POST
+
+**Kullanım :**
+
+
+`request.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
