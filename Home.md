@@ -1,31 +1,155 @@
-# ServiceConnect.dll
+<h1><b>ServiceConnect.dll<b></h1>
 
+# HttpServiceRequest
 
-## HttpServiceRequest
+Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
-Senkron istekte bulunur. Servisin güvenlik prosedürüne göre aşağıdaki gibi örneklenir.
+**Örnekleme**
 
+* Not Authentication.
 
-Örn.
+`HttpServiceRequest request = new HttpServiceRequest(); `
 
-// Not Authentication.
+* Basic Authentication.
 
-`HttpServiceRequest httpServiceRequest = new HttpServiceRequest(); `
+`HttpServiceRequest request = new HttpServiceRequest("userName","password");` 
+`
+* Token Based Authentication.
 
-// Basic Authentication.
-
-`HttpServiceRequest httpServiceRequest = new HttpServiceRequest("userName","password"); `
-
-// Token Based Authentication.
-
-`HttpServiceRequest httpServiceRequest = new HttpServiceRequest("token");`
-
-// Token Based Authentication.
-
-`HttpServiceRequest httpServiceRequest = new HttpServiceRequest("userName","password","tokenUrl");`
+`HttpServiceRequest request = new HttpServiceRequest("accessToken");`
 
 ***
 
+## Metotlar
+
+### 1. GET
+
+**Kullanım :**
 
 
+`request.GET(string requestUrl, string contentType = "application/json")`
+
+* Gönderilen Url adresine GET metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+            object response;
+            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            object response;
+            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            object response;
+            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+### 2. GET`<T>`
+
+**Kullanım :**
+
+
+`request.GET<CLASS>(string requestUrl, string contentType = "application/json")`
+
+* Gönderilen Url adresine GET metoduyla istekte bulunur.
+* Geriye istenilen Classta Obje Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+            List<Product> response;
+            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            List<Product> response;
+            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            List<Product> response;
+            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+
+
+### 3. POST
+
+**Kullanım :**
+
+
+`request.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            Product product = new Product()
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Gets",product);
 
