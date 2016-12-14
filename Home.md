@@ -433,7 +433,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
@@ -449,7 +449,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
@@ -465,7 +465,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
