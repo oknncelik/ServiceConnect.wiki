@@ -516,3 +516,81 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+### 11. DELETE
+
+**Kullanım :**
+
+
+`request.DELETE(string requestUrl, string contentType = "application/json")`
+
+* Gönderilen Url adresine DELETE metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            object response;
+            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+### 2. GET`<T>`
+
+**Kullanım :**
+
+
+`request.DELETE<CLASS>(string requestUrl, string contentType = "application/json")`
+
+* Gönderilen Url adresine DELETE metoduyla istekte bulunur.
+* Geriye istenilen Classta Obje Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+            Result response = new Result();
+            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            Result response = new Result();
+            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            Result response = new Result();
+            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+
