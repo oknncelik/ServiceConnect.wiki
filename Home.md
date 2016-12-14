@@ -24,6 +24,25 @@ Web servislere asenkron istekte bulunur.
 6. [POST`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#6-postt)
 
    POST<CLASS>(string requestUrl, string responseJsonObject, string contentType)
+7. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#7-put)
+
+   PUT(string requestUrl, object responseObject, string contentType)
+8. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#8-put)
+
+   PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")
+9. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#9-putt)
+
+   PUT<CLASS>(string requestUrl, object responseObject, string contentType)
+10. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#10-putt)
+
+   PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType)
+11. [DELETE](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#11-delete)
+
+   DELETE(string requestUrl, string contentType)
+11. [DELETE`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#12-deletet)
+
+   DELETE<CLASS>(string requestUrl, string contentType)
+
 
 
 
