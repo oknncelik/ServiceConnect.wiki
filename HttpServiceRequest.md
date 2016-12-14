@@ -49,7 +49,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             object response;
@@ -86,7 +86,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             List<Product> response;
@@ -139,7 +139,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -188,7 +188,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
@@ -238,7 +238,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -288,7 +288,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
@@ -346,7 +346,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             Product product = new Product();
 
@@ -397,7 +397,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
@@ -451,7 +451,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             Product product = new Product();
 
@@ -503,7 +503,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
@@ -544,7 +544,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             object response;
@@ -581,7 +581,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             Result response = new Result();
