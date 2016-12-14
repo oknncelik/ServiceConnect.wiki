@@ -1,5 +1,3 @@
-# HttpServiceRequest
-
 Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 **Örnekleme**
