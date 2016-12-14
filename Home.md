@@ -7,39 +7,19 @@ Web servislere asenkron istekte bulunur.
 
 ## Metotlar
 1. [GET(string requestUrl, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#1-get)
-2. [GET`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#2-gett)
+2. [GET`<T>`(string requestUrl, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#2-gett)
+3. [POST(string requestUrl, object responseObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#3-post)
+4. [POST(string requestUrl, string responseJsonObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#4-post)
+5. [POST`<T>`(string requestUrl, object responseObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#5-postt)
+6. [POST`<T>`(string requestUrl, string responseJsonObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#6-postt)
+7. [PUT(string requestUrl, object responseObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#7-put)
+8. [PUT(string requestUrl, string responseJsonObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#8-put)
+9. [PUT`<T>`(string requestUrl, object responseObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#9-putt)
+10. [PUT`<T>`(string requestUrl, string responseJsonObject, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#10-putt)
+11. [DELETE(string requestUrl, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#11-delete)
+11. [DELETE`<T>`(string requestUrl, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#12-deletet)
 
-   GET<CLASS>(string requestUrl, string contentType)
-3. [POST](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#3-post)
-
-   POST(string requestUrl, object responseObject, string contentType)
-4. [POST](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#4-post)
-
-   POST(string requestUrl, string responseJsonObject, string contentType)
-5. [POST`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#5-postt)
-
-   POST<CLASS>(string requestUrl, object responseObject, string contentType)
-6. [POST`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#6-postt)
-
-   POST<CLASS>(string requestUrl, string responseJsonObject, string contentType)
-7. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#7-put)
-
-   PUT(string requestUrl, object responseObject, string contentType)
-8. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#8-put)
-
-   PUT(string requestUrl, string responseJsonObject, string contentType)
-9. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#9-putt)
-
-   PUT<CLASS>(string requestUrl, object responseObject, string contentType)
-10. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#10-putt)
-
-   PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType)
-11. [DELETE](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#11-delete)
-
-   DELETE(string requestUrl, string contentType)
-11. [DELETE`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#12-deletet)
-
-   DELETE<CLASS>(string requestUrl, string contentType)
+   
 
 
 
