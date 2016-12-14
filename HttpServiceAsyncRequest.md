@@ -49,7 +49,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
             object response;
@@ -86,7 +86,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
             List<Product> response;
@@ -139,7 +139,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -190,7 +190,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest request = new HttpServiceAsyncRequest(accessToken);
 
@@ -242,7 +242,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -294,7 +294,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -354,7 +354,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -407,7 +407,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -463,7 +463,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -517,7 +517,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -560,7 +560,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
@@ -599,7 +599,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             // Token Based Authentication. 
 
-            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+            string accessToken = "Bearer naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
             HttpServiceAsyncRequest request = new HttpServiceAsyncRequest(accessToken);
 
