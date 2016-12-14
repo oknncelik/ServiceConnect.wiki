@@ -6,9 +6,7 @@
 Web servislere asenkron istekte bulunur.
 
 ## Metotlar
-1. [GET](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#1-get)
-
-   GET(string requestUrl, string contentType)
+1. [GET(string requestUrl, string contentType)](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#1-get)
 2. [GET`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#2-gett)
 
    GET<CLASS>(string requestUrl, string contentType)
