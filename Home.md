@@ -29,7 +29,7 @@ Web servislere asenkron istekte bulunur.
    PUT(string requestUrl, object responseObject, string contentType)
 8. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#8-put)
 
-   PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")
+   PUT(string requestUrl, string responseJsonObject, string contentType)
 9. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest#9-putt)
 
    PUT<CLASS>(string requestUrl, object responseObject, string contentType)
@@ -73,7 +73,7 @@ Web servislere senkron istekte bulunur.
    PUT(string requestUrl, object responseObject, string contentType)
 8. [PUT](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceRequest#8-put)
 
-   PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")
+   PUT(string requestUrl, string responseJsonObject, string contentType)
 9. [PUT`<T>`](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceRequest#9-putt)
 
    PUT<CLASS>(string requestUrl, object responseObject, string contentType)
