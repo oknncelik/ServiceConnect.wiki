@@ -301,3 +301,218 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+
+### 7. PUT
+
+**Kullanım :**
+
+
+`request.PUT(string requestUrl, object responseObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen obje ile  PUT metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+
+
+### 8. PUT
+
+**Kullanım :**
+
+
+`request.PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen JSON ile  PUT metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            object response;
+            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+### 9. PUT`<T>`
+
+**Kullanım :**
+
+
+`request.PUT<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen obje ile  PUT  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            Product product = new Product();
+
+            product.ID= 1;
+            product.ProductName = "Product 1";
+            product.ProductDescription = "Product Description 1";
+            product.ProductCategory = 1;
+
+            Result response = new Result();
+            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
+
+### 10. PUT`<T>`
+
+**Kullanım :**
+
+
+`request.PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+
+* Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
+* Geriye json formatında String Döner.
+* Content Type Default olarak "application/json" dur. 
+
+**Örn :**
+
+            // Not Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest();
+
+            string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+            //*****************************************************************************************
+
+            // Basic Authentication. 
+
+            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+
+            string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+            //*****************************************************************************************
+
+            // Token Based Authentication. 
+
+            string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
+
+            string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
+
+            Result response = new Result();
+            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+
+
+<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
