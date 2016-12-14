@@ -1,4 +1,4 @@
-Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklenir.
+Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklenir.
 
 **Örnekleme**
 
@@ -204,7 +204,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.POST<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -214,7 +214,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -222,13 +222,13 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -236,7 +236,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
@@ -244,13 +244,15 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
+
             Product product = new Product()
             product.ProductName = "Product 1";
             product.ProductDescription = "Product Description 1";
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
@@ -260,7 +262,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.POST<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -270,23 +272,23 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
             //*****************************************************************************************
 
@@ -294,10 +296,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
@@ -308,7 +312,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.PUT(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.PUT(string requestUrl, object responseObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen obje ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -318,7 +322,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             Product product = new Product();
 
@@ -328,13 +332,13 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             Product product = new Product();
 
@@ -344,7 +348,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
@@ -352,6 +356,8 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             Product product = new Product();
 
             product.ID= 1;
@@ -360,7 +366,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
 
 
@@ -369,7 +375,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen JSON ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -379,23 +385,23 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
             //*****************************************************************************************
 
@@ -403,17 +409,19 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             string json = { 'ID':1', 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
 ### 9. PUT`<T>`
 
 **Kullanım :**
 
 
-`request.PUT<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.PUT<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen obje ile  PUT  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -423,7 +431,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             Product product = new Product();
 
@@ -433,13 +441,13 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             Product product = new Product();
 
@@ -449,7 +457,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
             //*****************************************************************************************
 
@@ -457,6 +465,8 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             Product product = new Product();
 
             product.ID= 1;
@@ -465,7 +475,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
@@ -475,7 +485,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -485,23 +495,23 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
             //*****************************************************************************************
 
@@ -509,10 +519,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             string json = { 'ID':1,'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             Result response = new Result();
-            response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
+            response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
@@ -522,7 +534,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.DELETE(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.DELETE(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -532,17 +544,17 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest= new HttpServiceAsyncRequest();
             object response;
-            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
             object response;
-            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
             //*****************************************************************************************
 
@@ -550,16 +562,18 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             object response;
-            response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
 ### 12. DELETE`<T>`
 
 **Kullanım :**
 
 
-`request.DELETE<CLASS>(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.DELETE<CLASS>(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -569,17 +583,17 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
             Result response = new Result();
-            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest request = new HttpServiceAsyncRequest("user1","1234");
             Result response = new Result();
-            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
             //*****************************************************************************************
 
@@ -587,9 +601,11 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest request = new HttpServiceAsyncRequest(accessToken);
+
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             Result response = new Result();
-            response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
+            response = await asyncRequest.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
 
