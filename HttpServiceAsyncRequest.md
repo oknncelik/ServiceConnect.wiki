@@ -4,15 +4,15 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
 * Not Authentication.
 
-`HttpServiceRequest request = new HttpServiceRequest(); `
+`HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(); `
 
 * Basic Authentication.
 
-`HttpServiceRequest request = new HttpServiceRequest("userName","password");` 
+`HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("userName","password");` 
 `
 * Token Based Authentication.
 
-`HttpServiceRequest request = new HttpServiceRequest("accessToken");`
+`HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("accessToken");`
 
 ***
 
@@ -23,7 +23,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.GET(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -33,17 +33,17 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
             object response;
-            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
             object response;
-            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
             //*****************************************************************************************
 
@@ -51,16 +51,16 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
-            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
             object response;
-            response = request.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
 ### 2. GET`<T>`
 
 **Kullanım :**
 
 
-`request.GET<CLASS>(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.GET<CLASS>(string requestUrl, string contentType = "application/json")`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -70,17 +70,17 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
             List<Product> response;
-            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
             List<Product> response;
-            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
             //*****************************************************************************************
 
@@ -88,9 +88,9 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
-            HttpServiceRequest request = new HttpServiceRequest(accessToken);
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
             List<Product> response;
-            response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
+            response = await asyncRequest.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
 <b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
 
@@ -101,7 +101,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.POST(string requestUrl, object responseObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -111,7 +111,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -119,13 +119,13 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             Product product = new Product()
             product.ProductName = "Product 1";
@@ -133,7 +133,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
             //*****************************************************************************************
 
@@ -141,13 +141,15 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
+
             Product product = new Product()
             product.ProductName = "Product 1";
             product.ProductDescription = "Product Description 1";
             product.ProductCategory = 1;
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
 
 
@@ -156,7 +158,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -166,23 +168,23 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             // Not Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
             //*****************************************************************************************
 
             // Basic Authentication. 
 
-            HttpServiceRequest request = new HttpServiceRequest("user1","1234");
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest("user1","1234");
 
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
             //*****************************************************************************************
 
@@ -190,10 +192,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
+            HttpServiceAsyncRequest request = new HttpServiceAsyncRequest(accessToken);
+
             string json = { 'ProductName':'Product 1','ProductDescription':'Product Description','ProductCategory:1'};
 
             object response;
-            response = request.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
+            response = await asyncRequest.POST("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
 ### 5. POST`<T>`
 
