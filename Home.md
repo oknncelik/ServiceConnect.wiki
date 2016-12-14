@@ -554,7 +554,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             object response;
             response = request.DELETE("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
 
-### 2. GET`<T>`
+### 2. DELETE`<T>`
 
 **Kullanım :**
 
