@@ -1,9 +1,11 @@
 <h1><b>ServiceConnect.dll<b></h1>
 
-* **HttpServiceRequest**
+[HttpServiceRequest](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceRequest)
 
-Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklenir.
+Web servislere senkron istekte bulunur.
 
-* **HttpServiceAsyncRequest**
 
-Asenkron istekte bulunur. Servisin güvenlik prosedürüne göre aşağıdaki gibi örneklenir. Çağırıldığı metod ”async” olmalıdır ve ”await” anahtar gelimesiyle metodlar çağırılmalıdır.
+
+[HttpServiceAsyncRequest](https://github.com/okancelik/ServiceConnect/wiki/HttpServiceAsyncRequest)
+
+Web servislere asenkron istekte bulunur.
