@@ -51,7 +51,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
-            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
             object response;
             response = await asyncRequest.GET("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
@@ -244,7 +244,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             string accessToken = "naxwfgabfubvWIOEFYB2C6ZCNLUITlFGKVNNFHFGFFgfdgjsgsfsgGdgdfGDFhdfjddgh...";
 
-            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest();
+            HttpServiceAsyncRequest asyncRequest = new HttpServiceAsyncRequest(accessToken);
 
             Product product = new Product()
             product.ProductName = "Product 1";
