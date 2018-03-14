@@ -23,7 +23,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.GET(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.GET(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -60,7 +60,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.GET<CLASS>(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.GET<CLASS>(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -101,7 +101,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.POST(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -158,7 +158,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.POST(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -204,7 +204,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.POST<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.POST<CLASS>(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -262,7 +262,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.POST<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.POST<CLASS>(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -303,16 +303,12 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             Result response = new Result();
             response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
-
 ### 7. PUT
 
 **Kullanım :**
 
 
-`await asyncRequest.PUT(string requestUrl, object responseObject, string contentType = "application/json")`
+`await asyncRequest.PUT(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -375,7 +371,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.PUT(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -477,15 +473,12 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             Result response = new Result();
             response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 10. PUT`<T>`
 
 **Kullanım :**
 
 
-`await asyncRequest.PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`await asyncRequest.PUT<CLASS>(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -527,14 +520,12 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             response = await asyncRequest.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 11. DELETE
 
 **Kullanım :**
 
 
-`await asyncRequest.DELETE(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.DELETE(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -573,7 +564,7 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 **Kullanım :**
 
 
-`await asyncRequest.DELETE<CLASS>(string requestUrl, string contentType = "application/json")`
+`await asyncRequest.DELETE<CLASS>(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -606,7 +597,4 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             Result response = new Result();
             response = await asyncRequest.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 
