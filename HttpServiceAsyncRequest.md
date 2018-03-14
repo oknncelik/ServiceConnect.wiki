@@ -92,9 +92,6 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             List<Product> response;
             response = await asyncRequest.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
-
 
 ### 3. POST
 
@@ -254,9 +251,6 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
             Result response = new Result();
             response = await asyncRequest.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 6. POST`<T>`
 
 **Kullanım :**
@@ -363,8 +357,6 @@ Asenkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örnekle
 
             object response;
             response = await asyncRequest.PUT("http://192.168.1.79/ExampleApi/api/Products/Update",product);
-
-
 
 ### 8. PUT
 
