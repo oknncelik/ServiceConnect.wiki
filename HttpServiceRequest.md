@@ -23,7 +23,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.GET(string requestUrl, string contentType = "application/json")`
+`request.GET(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -60,7 +60,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.GET<CLASS>(string requestUrl, string contentType = "application/json")`
+`request.GET<CLASS>(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine GET metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -92,16 +92,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             List<Product> response;
             response = request.GET<List<Product>>("http://192.168.1.79/ExampleApi/api/Products/Gets");
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
-
-
 ### 3. POST
 
 **Kullanım :**
 
 
-`request.POST(string requestUrl, object responseObject, string contentType = "application/json")`
+`request.POST(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -156,7 +152,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`request.POST(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -200,7 +196,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.POST<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+`request.POST<CLASS>(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -249,14 +245,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",product);
 
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 6. POST`<T>`
 
 **Kullanım :**
 
 
-`request.POST<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`request.POST<CLASS>(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -296,15 +290,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             response = request.POST<Result>("http://192.168.1.79/ExampleApi/api/Products/Create",json);
 
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
-
 ### 7. PUT
 
 **Kullanım :**
 
 
-`request.PUT(string requestUrl, object responseObject, string contentType = "application/json")`
+`request.PUT(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -365,7 +356,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.PUT(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`request.PUT(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  PUT metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -409,7 +400,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.PUT<CLASS>(string requestUrl, object responseObject, string contentType = "application/json")`
+`request.PUT<CLASS>(string requestUrl, object responseObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen obje ile  PUT  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -464,14 +455,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",product);
 
 
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 10. PUT`<T>`
 
 **Kullanım :**
 
 
-`request.PUT<CLASS>(string requestUrl, string responseJsonObject, string contentType = "application/json")`
+`request.PUT<CLASS>(string requestUrl, string responseJsonObject, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine gönderilen JSON ile  POST  metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -510,15 +499,12 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             Result response = new Result();
             response = request.PUT<Result>("http://192.168.1.79/ExampleApi/api/Products/Update",json);
 
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
-
 ### 11. DELETE
 
 **Kullanım :**
 
 
-`request.DELETE(string requestUrl, string contentType = "application/json")`
+`request.DELETE(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye json formatında String Döner.
@@ -555,7 +541,7 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
 **Kullanım :**
 
 
-`request.DELETE<CLASS>(string requestUrl, string contentType = "application/json")`
+`request.DELETE<CLASS>(string requestUrl, int timeOut = 0, string contentType = null)`
 
 * Gönderilen Url adresine DELETE metoduyla istekte bulunur.
 * Geriye istenilen Classta Obje Döner.
@@ -586,7 +572,5 @@ Senkron istekte bulunur. Uygun Authenticationa göre aşağıdaki gibi örneklen
             HttpServiceRequest request = new HttpServiceRequest(accessToken);
             Result response = new Result();
             response = request.DELETE<Result>("http://192.168.1.79/ExampleApi/api/Products/Delete/1");
-
-<b> NOT : Newtonsoft.Json.dll dosyası referans edilmezse çalışmaz. </b>
 
 
